@@ -1,1 +1,1 @@
-Welcome to the yqvod wiki!
+Welcome to the yqvod api wiki!
